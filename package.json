@@ -1,43 +1,28 @@
 {
   "name": "@ai-native-solutions/fallenterprise-mcp",
   "version": "1.0.0",
-  "description": "Model Context Protocol server (stdio) for FallEnterprise — tier assessment, ROI calculator, blueprint, deployment ladder, tier lookup.",
+  "description": "fallenterprise MCP server · stdio wrapper around @ai-native-solutions/fallenterprise-sdk",
   "type": "module",
   "main": "src/index.js",
   "bin": {
     "fallenterprise-mcp": "src/index.js"
   },
-  "files": [
-    "src",
-    "README.md",
-    "LICENSE"
-  ],
-  "keywords": [
-    "mcp",
-    "model-context-protocol",
-    "claude",
-    "fallenterprise",
-    "ai",
-    "smb",
-    "sovereign",
-    "llm",
-    "consulting"
-  ],
-  "author": "AI Native Solutions",
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": ["fallenterprise", "mcp", "model-context-protocol", "ai-native-solutions"],
+  "author": "AI-Native Solutions",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/sjgant80-hub/fallenterprise-mcp.git"
-  },
-  "homepage": "https://github.com/sjgant80-hub/fallenterprise-mcp",
-  "bugs": {
-    "url": "https://github.com/sjgant80-hub/fallenterprise-mcp/issues"
+    "url": "https://github.com/sjgant80-hub/fallenterprise-mcp.git"
   },
   "dependencies": {
-    "@ai-native-solutions/fallenterprise-sdk": "^1.0.0",
-    "@modelcontextprotocol/sdk": "^1.0.4"
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@ai-native-solutions/fallenterprise-sdk": "^1.0.0"
   },
-  "engines": {
-    "node": ">=18"
+  "publishConfig": {
+    "access": "public"
   }
 }
