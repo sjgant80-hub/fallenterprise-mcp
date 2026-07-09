@@ -1,0 +1,43 @@
+{
+  "name": "@ai-native-solutions/fallenterprise-mcp",
+  "version": "1.0.0",
+  "description": "Model Context Protocol server (stdio) for FallEnterprise — tier assessment, ROI calculator, blueprint, deployment ladder, tier lookup.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "fallenterprise-mcp": "src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "fallenterprise",
+    "ai",
+    "smb",
+    "sovereign",
+    "llm",
+    "consulting"
+  ],
+  "author": "AI Native Solutions",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sjgant80-hub/fallenterprise-mcp.git"
+  },
+  "homepage": "https://github.com/sjgant80-hub/fallenterprise-mcp",
+  "bugs": {
+    "url": "https://github.com/sjgant80-hub/fallenterprise-mcp/issues"
+  },
+  "dependencies": {
+    "@ai-native-solutions/fallenterprise-sdk": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
